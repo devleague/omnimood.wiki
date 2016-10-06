@@ -3,10 +3,10 @@ calculation in [mood.js](https://github.com/devleague/omnimood/blob/master/publi
 
 ## Naive Approach
 1. Sum all of the emoji values
-     sum += emoji[value] * emoji[amount];
+> sum += emoji[value] * emoji[amount];
 2. Sum all of the emoji amounts
-     total += emoji[amount];
+> total += emoji[amount];
 3. Divide the sum by total to get an approximate average mood (can be positive or negative)
-     moodValue = sum / total;
+> moodValue = sum / total;
 
 
