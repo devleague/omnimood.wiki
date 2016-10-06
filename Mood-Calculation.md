@@ -1,12 +1,12 @@
 # Mood Calculation by Country
-calculations in [mood.js](https://github.com/devleague/omnimood/blob/master/public/js/mood.js)
+calculation in [mood.js](https://github.com/devleague/omnimood/blob/master/public/js/mood.js)
 
-## Calculation 1 - Used for comparing countries
-One mood value calculated per country:
-- a positive emoji increments the mood value
-- a negative emoji decrements the mood value
+## Naive Approach
+1. Sum all of the emoji values
+    sum += emoji[value] * emoji[amount];
+2. Sum all of the emoji amounts
+    total += emoji[amount];
+3. Divide the sum by total to get an approximate average mood (can be positive or negative)
+    moodValue = sum / total;
 
-## Calculation 2 - Used for getting average mood of country
-This mood value is the percentage of how positive the country is
-- positive emoji values / total emojis
 
