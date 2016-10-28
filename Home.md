@@ -4,7 +4,8 @@ A real time world map that shows the different types of moods (based on emojis :
 
 # 3D View
 
-# Flat Map
+# Flat Map (Pings)
+Displays highlighted mood circle and emoji(if available) of tweet on map based on the Lat. and Lng. of the tweet.  The Emoji List on the top right displays the tracked emojis.
 
 # Detailed Country Information
 
