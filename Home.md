@@ -3,6 +3,7 @@
 A real time world map that shows the different types of moods (based on emojis :smirk:) all across the world based on social media tweets.
 
 # 3D View
+Displays a 3D view of the world using a D3 globe.  The color pings show the different moods that represent a specific emoji that was parsed from a tweet.  
 
 # Flat Map (Pings)
 Displays highlighted mood circle and emoji(if available) of tweet on map based on the Lat. and Lng. of the tweet.  The Emoji List on the top right displays the tracked emojis.
